@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- App Name -->
+    <string name="app_name">AppResourse</string>
+
+    <string name="welcome_back">¡Bienvenido!</string>
+    <string name="email">Correo electrónico</string>
+    <string name="password">Contraseña</string>
+    <string name="login">Iniciar Sesión</string>
+    <string name="register">Registrarse</string>
+    <string name="no_account">¿No tienes una cuenta? Regístrate aquí</string>
+    <string name="have_account">¿Ya tienes una cuenta? Inicia sesión</string>
+
+    <string name="create_account">Crear Cuenta</string>
+    <string name="confirm_password">Confirmar Contraseña</string>
+
+    <string name="resources_list">Lista de Recursos</string>
+    <string name="search_hint">Buscar por ID, título o tipo...</string>
+    <string name="add_resource">Agregar Recurso</string>
+    <string name="logout">Cerrar Sesión</string>
+
+    <string name="resource_details">Detalles del Recurso</string>
+    <string name="title">Título</string>
+    <string name="description">Descripción</string>
+    <string name="type">Tipo</string>
+    <string name="image_url">URL de Imagen</string>
+    <string name="link">Enlace</string>
+    <string name="save">Guardar</string>
+    <string name="delete">Eliminar</string>
+    <string name="edit">Editar</string>
+    <string name="view_link">Ver Enlace</string>
+
+    <!-- Messages -->
+    <string name="loading">Cargando...</string>
+    <string name="error_occurred">Ocurrió un error</string>
+    <string name="success">Éxito</string>
+    <string name="resource_deleted">Recurso eliminado</string>
+    <string name="resource_saved">Recurso guardado</string>
+    <string name="fill_all_fields">Por favor, complete todos los campos</string>
+    <string name="password_requirements">La contraseña debe tener mínimo 8 caracteres, una mayúscula, una minúscula, un número y un carácter especial</string>
+    <string name="passwords_not_match">Las contraseñas no coinciden</string>
+
+    <!-- Types -->
+    <string name="type_video">Video</string>
+    <string name="type_article">Artículo</string>
+    <string name="type_book">Libro</string>
+    <string name="type_course">Curso</string>
+</resources>

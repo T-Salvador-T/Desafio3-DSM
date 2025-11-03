@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "170957755713",
+    "project_id": "desafio3-dsm-ee019",
+    "storage_bucket": "desafio3-dsm-ee019.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:170957755713:android:cff7c8ecb8e85af8c5bdc0",
+        "android_client_info": {
+          "package_name": "edu.udb.sv"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDM8eVVQDCRX7_mpdvs3KCrPmM6abq4HCo"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

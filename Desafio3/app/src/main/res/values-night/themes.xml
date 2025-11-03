@@ -1,0 +1,29 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Base application theme for night mode. -->
+    <style name="Base.Theme.ResourcesApp" parent="Theme.MaterialComponents.DayNight.DarkActionBar">
+        <item name="colorPrimary">@color/fuchsia</item>
+        <item name="colorPrimaryDark">@color/purple</item>
+        <item name="colorAccent">@color/aqua</item>
+        <item name="android:windowBackground">@color/dark_background</item>
+        <item name="android:statusBarColor">@color/black</item>
+        <item name="android:navigationBarColor">@color/black</item>
+        <!-- Quitamos el título de la ActionBar -->
+        <item name="windowActionBar">false</item>
+        <item name="windowNoTitle">true</item>
+    </style>
+
+    <style name="Theme.ResourcesApp" parent="Base.Theme.ResourcesApp">
+        <item name="android:buttonStyle">@style/RoundedButton</item>
+        <item name="materialButtonStyle">@style/RoundedButton</item>
+    </style>
+
+    <style name="RoundedButton" parent="Widget.MaterialComponents.Button">
+        <item name="android:background">@drawable/button_gradient</item>
+        <item name="android:textColor">@color/black</item>
+        <item name="android:paddingStart">24dp</item>
+        <item name="android:paddingEnd">24dp</item>
+        <item name="android:minWidth">0dp</item>
+        <item name="android:minHeight">0dp</item>
+        <item name="cornerRadius">25dp</item>
+    </style>
+</resources>
